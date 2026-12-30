@@ -2,6 +2,13 @@
 
 I'm a product leader who also builds. I've worked on that problem in job search, streaming TV, delivery, payments and wholesale. Right now I'm digging into why robotaxi fleets run so empty.
 
+### Projects
+
+- **[Once or Twice](https://github.com/nave462000/once-or-twice).** An AI agent books a room, but the reply gets lost. Does it book the room again? And do the tools that prevent that turn away customers who really wanted two? This tests nine of them. [See the results](https://nave462000.github.io/once-or-twice/results/).
+- **[Filed in Time](https://github.com/nave462000/filed-in-time).** Every year, thousands of small nonprofits lose their tax-exempt status because a short online form was missed. This finds the ones at risk, so someone can reach them before the deadline. In progress.
+
+Both are built with Claude.
+
 ### What I've worked on
 
 - **Matching and ranking.** At Indeed, I led the core matching platform behind job recommendations.
